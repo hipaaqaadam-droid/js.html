@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+         /*Question 1: Creating Objects Using Object Literals
+*/
+
+        // Creating three student objects
+        let student1 = {
+            name: "Ali",
+            age: 18,
+            city: "Mogadishu"
+        };
+
+        let student2 = {
+            name: "muno",
+            age: 19,
+            city: "Hargeisa"
+        };
+
+        let student3 = {
+            name: "omar",
+            age: 17,
+            city: "Kismayo"
+        };
+
+        // Display student information
+        console.log("Student Information:");
+        console.log(student1);
+        console.log(student2);
+        console.log(student3);
+
+        /*
+        Question 2: Creating Objects Using Constructor Functions
+        */
+
+        // Constructor function
+        function Employee(id, name, position, salary) {
+            this.id = id;
+            this.name = name;
+            this.position = position;
+            this.salary = salary;
+        }
+
+        // Creating employee objects using new keyword
+        let employee1 = new Employee(1, "Ahmed", "Manager", 800);
+        let employee2 = new Employee(2, "Fatima", "Accountant", 600);
+        let employee3 = new Employee(3, "Mohamed", "Clerk", 400);
+
+        // Display employee information
+        console.log("Employee Information:");
+        console.log(employee1);
+        console.log(employee2);
+        console.log(employee3);
+
+        /*
+        Question 3: Creating Objects Using Class Syntax
+        */
+
+        // Class definition
+        class Car {
+            constructor(brand, model, year) {
+                this.brand = brand;
+                this.model = model;
+                this.year = year;
+            }
+        }
+
+        // Creating car objects (Somali-style names)
+        let car1 = new Car("Toyota", "Dhaqso", 2020);
+        let car2 = new Car("Nissan", "Guuleed", 2019);
+        let car3 = new Car("Hyundai", "Hilaac", 2021);
+
+        // Display car information
+        console.log("Car Information:");
+        console.log(car1);
+        console.log(car2);
+        console.log(car3);
+    </script>
+</body>
+</html>
